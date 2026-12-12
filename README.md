@@ -1,2 +1,2 @@
-#7COM1079- Team Research and Development Project
-##Video Game films
+# 7COM1079 – Team Research & Development Project  
+## Video Game Films
