@@ -47,9 +47,9 @@ All plots are exported as high-resolution PNG files.
 
 ## ▶️ How to Run the Analysis
 ### Requirements
--Software: R and RStudio (or an R environment capable of running tidyverse and ggplot2 scripts)
--R Package: tidyverse (which includes readr/read_csv(), dplyr/filter(), summarise(), select(), and ggplot2)
--Dataset: The CSV dataset for video-game films (1993–2021) containing 42 rows and 7 columns (Title, Release date, Worldwide box office, Rotten Tomatoes, Metacritic, Distributor, and Original game publisher)
+- Software: R and RStudio (or an R environment capable of running tidyverse and ggplot2 scripts)
+- R Package: tidyverse (which includes readr/read_csv(), dplyr/filter(), summarise(), select(), and ggplot2)
+- Dataset: The CSV dataset for video-game films (1993–2021) containing 42 rows and 7 columns (Title, Release date, Worldwide box office, Rotten Tomatoes, Metacritic, Distributor, and Original game publisher)
 
 ### Run
 -```r
