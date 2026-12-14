@@ -65,7 +65,6 @@ Since the $p$-value ($4.598 \times 10^{-14}$) is well below the significance thr
 ## 🚀 How to Reproduce the Analysis
 
 ### Prerequisites
-Ensure you have **R** (version 4.0+) and **RStudio** installed, along with the `tidyverse` package:
 ```r
 install.packages("tidyverse")
 ```
