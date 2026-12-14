@@ -52,7 +52,6 @@ Since the $p$-value ($4.598 \times 10^{-14}$) is well below the significance thr
 ---
 
 ## 🗂️ Repository Structure
-*(Note: Update filenames below if your local script or image filenames differ)*
 ```text
 ├── README.md                     # Project documentation and summary of findings
 ├── video_game_films.csv          # Raw dataset (42 video-game films, 1993–2021)
